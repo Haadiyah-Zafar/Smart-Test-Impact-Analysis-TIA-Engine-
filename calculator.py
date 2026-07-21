@@ -4,7 +4,7 @@ def add(a, b):
 
 def subtract(a, b):
     # DUMMY COMMENT: Another test change to trigger engine!
-    return a - b
+    return (a - b) # Modifying code line to trigger engine
 
 def multiply(a, b):
     return a * b
