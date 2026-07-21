@@ -1,4 +1,5 @@
 def add(a, b):
+    # DUMMY COMMENT: We added this line to test our Git Diff Parser!
     return a + b
 
 def subtract(a, b):
