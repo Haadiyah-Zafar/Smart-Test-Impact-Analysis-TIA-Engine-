@@ -9,8 +9,6 @@ def extract_coverage_map():
     dependency_graph = {}
     measured_files = cov_data.measured_files()
 
-    print(f"Measured files: {measured_files}")
-
     for file_path in measured_files:
         if "test_" in file_path or "calculator.py" not in file_path:
             continue
@@ -19,7 +17,6 @@ def extract_coverage_map():
         dependency_graph[file_name] = {}
         
         contexts = cov_data.contexts_by_lineno(file_path)
-        print(f"Raw contexts for {file_name}: {contexts}")
         
         for line_num, test_contexts in contexts.items():
             clean_tests = []
